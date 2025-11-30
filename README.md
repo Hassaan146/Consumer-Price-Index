@@ -329,7 +329,7 @@ pip install pandas numpy networkx scipy openpyxl matplotlib seaborn rich questio
 
 ## 🎥 Demo Video
 
-**YouTube Link:** [INSERT_YOUR_YOUTUBE_LINK_HERE]
+**YouTube Link:** https://youtu.be/58B9H98hzIM
 
 **Video Contents (8-10 minutes):**
 1. Introduction & Problem Context (1 min)
